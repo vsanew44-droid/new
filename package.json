@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "cd /workspace/project_files && next dev",
-    "build": "cd /workspace/project_files && next build",
-    "start": "cd /workspace/project_files && next start",
-    "lint": "eslint ."
-  },
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start",
+  "lint": "eslint ."
+}
   "root": "/workspace/project_files",
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
